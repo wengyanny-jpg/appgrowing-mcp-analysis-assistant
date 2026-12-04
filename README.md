@@ -31,11 +31,9 @@ No API key is bundled. Manage credentials through your host and MCP configuratio
 
 > Use appgrowing-mcp-analysis-assistant with AppGrowing MCP to discover AI photo-editing apps worth researching in Japan. Explain why each candidate merits further study.
 
-> Analyze the eight video creatives with the highest estimated cumulative impressions among Duolingo ads active in the US over the last 30 days. Compare humor, character use, and calls to action.
+> Analyze the 100 video creatives with the highest estimated impressions among Whiteout survival ads active in the US over the last 30 days.
 
 > Compare Temu's UK ad creatives last month and this month through the latest complete day. Focus on promotions, product presentation, and spoken messaging.
-
-> We are launching a sleep app and have 12,000 AI Points for US competitor research. Recommend approaches and estimate costs. Do not run paid queries yet.
 
 For follow-up work:
 
